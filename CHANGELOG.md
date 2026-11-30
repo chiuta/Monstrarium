@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- New: blank printable “Monster card” sheets (4 per sheet: name, maker, materials, sound, special power, drawing box) in the Album tab, next to the attendance sheet and the ballot; text in 8 languages (non-Romanian wording AI-assisted); nothing is saved. Test: tests/sheets.test.mjs (8 languages). Real paper printing not checked, only print-media emulation.
+
 ## 2.4.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii

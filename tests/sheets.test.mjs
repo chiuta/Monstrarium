@@ -18,6 +18,10 @@ for (const l of LANGS) {
   const v = await page.evaluate(() => ({ps: window.__ps, txt: window.__txt, cats: document.querySelectorAll("#psheets tbody tr").length, mons: document.querySelectorAll("#psheets li").length}));
   check(l + ": buletinul de vot are 5 categorii și lista monștrilor", v.ps === "vote" && v.cats === 5 && v.mons >= 1 && !/\bsh_[a-z0-9]+\b/.test(v.txt), v);
   await page.evaluate(() => window.dispatchEvent(new Event("afterprint")));
+  await page.click('[data-act="shcard"]');
+  const c = await page.evaluate(() => ({ps: window.__ps, txt: window.__txt, cards: document.querySelectorAll("#psheets table.shC").length, rows: document.querySelectorAll("#psheets table.shC")[0].querySelectorAll("tbody tr").length}));
+  check(l + ": fișele de monstru: 4 fișe cu 6 rânduri, fără chei brute", c.ps === "card" && c.cards === 4 && c.rows === 6 && !/\bsh_[a-z0-9]+\b/.test(c.txt) && !/\balb_[a-z]+\b/.test(c.txt), c);
+  await page.evaluate(() => window.dispatchEvent(new Event("afterprint")));
 }
 // în modul de tipărire se vede doar foaia
 await page.goto(url0 + "?lang=ro");
