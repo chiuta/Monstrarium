@@ -59,7 +59,7 @@ Nicio urmărire, niciun cont, nicio cerere către servere externe. Datele (setă
 
 ## Licență
 
-MIT — © 2026 Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0 — © 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Susține proiectul
 

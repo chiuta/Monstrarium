@@ -51,7 +51,7 @@ Sem rastreio, sem contas, sem pedidos a servidores externos. As definições e o
 
 ## Licença
 
-MIT — © 2026 Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0 — © 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Apoie o projeto
 

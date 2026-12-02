@@ -51,7 +51,7 @@ Kein Tracking, keine Konten, keine Anfragen an externe Server. Einstellungen und
 
 ## Lizenz
 
-MIT — © 2026 Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0 — © 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Projekt unterstützen
 

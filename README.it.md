@@ -51,7 +51,7 @@ Nessun tracciamento, nessun account, nessuna richiesta a server esterni. Imposta
 
 ## Licenza
 
-MIT — © 2026 Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0 — © 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Sostieni il progetto
 

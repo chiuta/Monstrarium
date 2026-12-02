@@ -59,7 +59,7 @@ No tracking, no accounts, no requests to external servers. Your settings and cou
 
 ## License
 
-MIT — © 2026 Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0 — © 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Support the project
 

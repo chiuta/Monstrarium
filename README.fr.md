@@ -51,7 +51,7 @@ Aucun pistage, aucun compte, aucune requête vers des serveurs externes. Vos ré
 
 ## Licence
 
-MIT — © 2026 Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0 — © 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Soutenir le projet
 

@@ -51,7 +51,7 @@ Nincs követés, nincs fiók, nincs kérés külső szerverekre. A beállításo
 
 ## Licenc
 
-MIT — © 2026 Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0 — © 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Támogasd a projektet
 
