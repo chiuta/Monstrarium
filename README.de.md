@@ -38,7 +38,7 @@ MONSTRARIUM berechnet selbst, welche Recyclingmaterialien für eine Monster-Werk
 ## Veröffentlichung auf GitHub Pages
 
 1. Alles in ein Repository hochladen (z. B. `monstrarium`) und **Settings → Pages** aktivieren.
-2. Für Vorschauen beim Teilen muss die Website-Adresse mit der in den Dateien übereinstimmen (`https://chiuta.github.io/monstrarium/`). Andernfalls: `./set-site.sh https://deine-adresse/`.
+2. Für Vorschauen beim Teilen muss die Website-Adresse mit der in den Dateien übereinstimmen (`https://monstrarium.chiuta.ro/`). Andernfalls: `./set-site.sh https://deine-adresse/`.
 3. Die Links `m/<Sprache>/<Monster>.html` liefern Vorschaubild und -text und führen direkt zur Animation des Monsters. Generierte Monster werden mit dem Ankerlink (`#c=Code`) und dem in der App erzeugten PNG-Bild geteilt.
 
 ## 👾 Katalog der 50 Monster mit dem Material jedes Monsters

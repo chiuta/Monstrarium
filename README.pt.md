@@ -38,7 +38,7 @@ O MONSTRARIUM calcula sozinho que materiais reciclados é preciso reunir para um
 ## Publicação no GitHub Pages
 
 1. Carregue tudo num repositório (p. ex. `monstrarium`) e ative **Settings → Pages**.
-2. Para as pré-visualizações ao partilhar, o endereço do site deve coincidir com o dos ficheiros (`https://chiuta.github.io/monstrarium/`). Se for outro: `./set-site.sh https://seu-endereco/`.
+2. Para as pré-visualizações ao partilhar, o endereço do site deve coincidir com o dos ficheiros (`https://monstrarium.chiuta.ro/`). Se for outro: `./set-site.sh https://seu-endereco/`.
 3. Os links `m/<língua>/<monstro>.html` trazem imagem e texto de pré-visualização e levam diretamente à animação do monstro. Os monstros gerados partilham-se com o link com âncora (`#c=código`) e a imagem PNG criada na aplicação.
 
 ## 👾 Catálogo dos 50 monstros com os materiais de cada um

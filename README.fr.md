@@ -38,7 +38,7 @@ MONSTRARIUM calcule lui-même les matériaux recyclés à collecter pour un atel
 ## Publication sur GitHub Pages
 
 1. Téléversez tout dans un dépôt (par ex. `monstrarium`) et activez **Settings → Pages**.
-2. Pour les aperçus de partage, l'adresse du site doit correspondre à celle des fichiers (`https://chiuta.github.io/monstrarium/`). Sinon : `./set-site.sh https://votre-adresse/`.
+2. Pour les aperçus de partage, l'adresse du site doit correspondre à celle des fichiers (`https://monstrarium.chiuta.ro/`). Sinon : `./set-site.sh https://votre-adresse/`.
 3. Les liens `m/<langue>/<monstre>.html` portent une image et un texte d'aperçu et envoient directement à l'animation du monstre. Les monstres générés se partagent avec le lien à ancre (`#c=code`) et l'image PNG créée dans l'application.
 
 ## 👾 Catalogue des 50 monstres avec les matériaux de chacun

@@ -38,7 +38,7 @@ MONSTRARIUM calcola da solo quali materiali riciclati raccogliere per un laborat
 ## Pubblicazione su GitHub Pages
 
 1. Carica tutto in un repository (es. `monstrarium`) e attiva **Settings → Pages**.
-2. Per le anteprime di condivisione l'indirizzo del sito deve coincidere con quello nei file (`https://chiuta.github.io/monstrarium/`). Altrimenti: `./set-site.sh https://tuo-indirizzo/`.
+2. Per le anteprime di condivisione l'indirizzo del sito deve coincidere con quello nei file (`https://monstrarium.chiuta.ro/`). Altrimenti: `./set-site.sh https://tuo-indirizzo/`.
 3. I link `m/<lingua>/<mostro>.html` hanno immagine e testo di anteprima e portano direttamente all'animazione del mostro. I mostri generati si condividono con il link con ancora (`#c=codice`) e l'immagine PNG creata nell'app.
 
 ## 👾 Catalogo dei 50 mostri con i materiali di ciascuno

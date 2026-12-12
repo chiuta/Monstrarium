@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.4.5 — 2026-12-13
+
+SEO: adresă canonică pe domeniul propriu, Open Graph și Twitter complete, JSON-LD, robots.txt și sitemap.xml; adresa site-ului din previzualizări și din linkurile de distribuire (index.html și paginile m/) este acum https://monstrarium.chiuta.ro/ (set-site.sh); descrierea paginii în română.
+
 ## 2.4.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.

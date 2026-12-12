@@ -38,7 +38,7 @@ A MONSTRARIUM maga számolja ki, milyen újrahasznosított anyagokat kell össze
 ## Közzététel GitHub Pages-en
 
 1. Töltsd fel az egészet egy tárolóba (pl. `monstrarium`), és kapcsold be a **Settings → Pages** menüt.
-2. A megosztási előnézetekhez az oldal címének egyeznie kell a fájlokban lévővel (`https://chiuta.github.io/monstrarium/`). Ha más: `./set-site.sh https://a-te-cimed/`.
+2. A megosztási előnézetekhez az oldal címének egyeznie kell a fájlokban lévővel (`https://monstrarium.chiuta.ro/`). Ha más: `./set-site.sh https://a-te-cimed/`.
 3. Az `m/<nyelv>/<szörny>.html` linkek előnézeti képet és szöveget hordoznak, és közvetlenül a szörny animációjához visznek. A generált szörnyeket a horgonylinkkel (`#c=kód`) és az alkalmazásban készített PNG-képpel oszd meg.
 
 ## 👾 Az 50 szörny katalógusa, mindegyik anyagaival

@@ -46,7 +46,7 @@ MONSTRARIUM calculează singur ce materiale reciclate trebuie strânse pentru un
 ## Publicare pe GitHub Pages
 
 1. Încarcă tot conținutul într-un repo (de ex. `monstrarium`) și activează **Settings → Pages**.
-2. Pentru previzualizări la distribuire, adresa site-ului trebuie să fie cea din fișiere (`https://chiuta.github.io/monstrarium/`). Dacă e alta: `./set-site.sh https://adresa-ta/`.
+2. Pentru previzualizări la distribuire, adresa site-ului trebuie să fie cea din fișiere (`https://monstrarium.chiuta.ro/`). Dacă e alta: `./set-site.sh https://adresa-ta/`.
 3. Linkurile `m/<limbă>/<monstru>.html` au imagine și text de previzualizare și te duc automat la animația monstrului. Monștrii generați se distribuie cu linkul cu ancoră (`#c=cod`) și cu imaginea PNG din aplicație.
 
 ## 👾 Catalogul celor 50 de monștri, cu materialele fiecăruia
