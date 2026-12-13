@@ -1,5 +1,9 @@
 # Changelog
 
+## Nepublicat
+
+- Generatorul de monștri: codul partajabil lipit cu ghilimele, spații sau punct la capete este acceptat, iar Enter în câmpul de cod îl încarcă (ca butonul „Încarcă”); validarea strictă a codului rămâne neschimbată. Test nou `tests/code-paste.test.mjs`.
+
 ## 2.4.5 — 2026-12-13
 
 SEO: adresă canonică pe domeniul propriu, Open Graph și Twitter complete, JSON-LD, robots.txt și sitemap.xml; adresa site-ului din previzualizări și din linkurile de distribuire (index.html și paginile m/) este acum https://monstrarium.chiuta.ro/ (set-site.sh); descrierea paginii în română.
